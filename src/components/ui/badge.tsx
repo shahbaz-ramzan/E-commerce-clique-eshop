@@ -12,7 +12,7 @@ export function Badge({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border border-[var(--color-border-strong)] bg-[var(--overlay-soft)] px-3 py-1 text-xs font-medium text-[var(--color-fg-muted)]",
+        "inline-flex items-center gap-1.5 rounded-full border border-[var(--color-border-strong)] bg-[var(--overlay-soft)] px-3 py-1 text-xs font-medium text-(--color-fg-muted)",
         glow && "shadow-[0_0_20px_-4px_var(--color-primary)]",
         className
       )}
@@ -26,7 +26,7 @@ export function Tag({ children, className }: { children: React.ReactNode; classN
   return (
     <span
       className={cn(
-        "inline-flex items-center rounded-md bg-[var(--color-surface-2)] px-2 py-0.5 text-xs font-medium text-[var(--color-fg-muted)]",
+        "inline-flex items-center rounded-md bg-[var(--color-surface-2)] px-2 py-0.5 text-xs font-medium text-(--color-fg-muted)",
         className
       )}
     >

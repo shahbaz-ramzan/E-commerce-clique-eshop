@@ -19,7 +19,7 @@ export function CTABanner() {
               We help e-commerce sellers grow faster with complete account solutions — from product sourcing and listing optimization to sales, order, and performance management.
             </p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-              <Button variant="secondary" size="lg" className="bg-white text-[var(--color-primary)] hover:bg-white/90">
+              <Button variant="secondary" size="lg" className="bg-white text-(--color-primary) hover:bg-white/90">
                 Get a Quote <ArrowRight className="h-4 w-4" />
               </Button>
               <Button

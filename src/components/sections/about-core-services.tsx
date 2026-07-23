@@ -47,9 +47,9 @@ export function AboutCoreServices() {
         <StaggerGroup className="mt-16 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <StaggerItem key={s.title}>
-              <s.icon className="h-7 w-7 text-[var(--color-primary)]" />
+              <s.icon className="h-7 w-7 text-(--color-primary)" />
               <h3 className="mt-4 text-lg font-semibold">{s.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[var(--color-fg-muted)]">{s.desc}</p>
+              <p className="mt-2 text-sm leading-relaxed text-(--color-fg-muted)">{s.desc}</p>
             </StaggerItem>
           ))}
         </StaggerGroup>

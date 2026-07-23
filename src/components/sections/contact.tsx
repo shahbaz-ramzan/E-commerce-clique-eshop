@@ -27,7 +27,7 @@ export function Contact() {
               Would you like to{" "}
               <span className="text-gradient">start a project with us?</span>
             </h2>
-            <p className="mt-4 max-w-md text-lg text-[var(--color-fg-muted)]">
+            <p className="mt-4 max-w-md text-lg text-(--color-fg-muted)">
               Tell us about your store and marketplace goals — we&apos;ll get
               back to you shortly.
             </p>
@@ -36,10 +36,10 @@ export function Contact() {
               {info.map((item) => (
                 <div key={item.label} className="flex items-center gap-4">
                   <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-border-strong)] bg-[var(--overlay-soft)]">
-                    <item.icon className="h-5 w-5 text-[var(--color-primary)]" />
+                    <item.icon className="h-5 w-5 text-(--color-primary)" />
                   </div>
                   <div>
-                    <p className="text-xs text-[var(--color-fg-subtle)]">
+                    <p className="text-xs text-(--color-fg-subtle)">
                       {item.label}
                     </p>
                     <p className="text-sm font-medium">{item.value}</p>
@@ -68,10 +68,10 @@ export function Contact() {
                         damping: 18,
                       }}
                     >
-                      <CheckCircle2 className="h-16 w-16 text-[var(--color-success)]" />
+                      <CheckCircle2 className="h-16 w-16 text-(--color-success)" />
                     </motion.div>
                     <h3 className="mt-6 text-xl font-semibold">Message sent</h3>
-                    <p className="mt-2 text-sm text-[var(--color-fg-muted)]">
+                    <p className="mt-2 text-sm text-(--color-fg-muted)">
                       A member of our team will reach out shortly.
                     </p>
                   </motion.div>

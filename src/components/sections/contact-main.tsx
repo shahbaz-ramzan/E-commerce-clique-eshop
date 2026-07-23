@@ -12,7 +12,7 @@ export function ContactMain() {
 
   return (
     <section id="contact-form" className="relative py-28 sm:py-36">
-      <div className="mx-auto max-w-[var(--container-max)] px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-(--container-max) px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-3">
           <Reveal direction="left">
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
@@ -37,10 +37,10 @@ export function ContactMain() {
                         damping: 18,
                       }}
                     >
-                      <CheckCircle2 className="h-16 w-16 text-[var(--color-success)]" />
+                      <CheckCircle2 className="h-16 w-16 text-(--color-success)" />
                     </motion.div>
                     <h3 className="mt-6 text-xl font-semibold">Message sent</h3>
-                    <p className="mt-2 text-sm text-[var(--color-fg-muted)]">
+                    <p className="mt-2 text-sm text-(--color-fg-muted)">
                       A member of our team will reach out shortly.
                     </p>
                   </motion.div>
@@ -60,14 +60,27 @@ export function ContactMain() {
                       name="email"
                       required
                     />
-                    <ValidationError prefix="Email" field="email" errors={state.errors} />
+                    <ValidationError
+                      prefix="Email"
+                      field="email"
+                      errors={state.errors}
+                    />
                     <TextAreaField
                       label="Your Message"
                       name="message"
                       required
                     />
-                    <ValidationError prefix="Message" field="message" errors={state.errors} />
-                    <Button type="submit" size="lg" className="w-full" disabled={state.submitting}>
+                    <ValidationError
+                      prefix="Message"
+                      field="message"
+                      errors={state.errors}
+                    />
+                    <Button
+                      type="submit"
+                      size="lg"
+                      className="w-full"
+                      disabled={state.submitting}
+                    >
                       {state.submitting ? "Sending..." : "Submit"}
                     </Button>
                   </motion.form>
@@ -95,27 +108,27 @@ export function ContactMain() {
             </h2>
 
             <div className="mt-8 space-y-6">
-              <h3 className="text-sm font-semibold text-[var(--color-fg-subtle)]">
+              <h3 className="text-sm font-semibold text-(--color-fg-subtle)">
                 Reach Us
               </h3>
               <div className="space-y-5">
                 <div className="flex items-start gap-4">
-                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[var(--color-primary)]" />
+                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-(--color-primary)" />
                   <p className="text-sm">220 Ferozpur Road, Ichra, Lahore</p>
                 </div>
                 <div className="flex items-center gap-4">
-                  <Mail className="h-5 w-5 shrink-0 text-[var(--color-primary)]" />
+                  <Mail className="h-5 w-5 shrink-0 text-(--color-primary)" />
                   <p className="text-sm">majid@cliqueeshop.com</p>
                 </div>
                 <div className="flex items-center gap-4">
-                  <Phone className="h-5 w-5 shrink-0 text-[var(--color-primary)]" />
+                  <Phone className="h-5 w-5 shrink-0 text-(--color-primary)" />
                   <p className="text-sm">+92 322 8406154</p>
                 </div>
               </div>
             </div>
 
             <div className="mt-10">
-              <h3 className="text-sm font-semibold text-[var(--color-fg-subtle)]">
+              <h3 className="text-sm font-semibold text-(--color-fg-subtle)">
                 Call us Today
               </h3>
               <p className="mt-2 text-2xl font-semibold">+92 322 8406154</p>

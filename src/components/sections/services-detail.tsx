@@ -70,7 +70,7 @@ export function ServicesDetail() {
                 <s.icon className="h-9 w-9 text-white" />
               </div>
               <h3 className="mt-6 text-xl font-semibold">{s.title}</h3>
-              <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-[var(--color-fg-muted)]">
+              <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-(--color-fg-muted)">
                 {s.points.join(" ")}
               </p>
               <Button variant="outline" className="mt-6" onClick={() => router.push("/#contact")}>

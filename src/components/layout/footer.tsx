@@ -50,7 +50,7 @@ export function Footer() {
                 <LogoMark />
                 {SITE.name}
               </Link>
-              <p className="mt-4 max-w-xs text-sm text-[var(--color-fg-muted)]">
+              <p className="mt-4 max-w-xs text-sm text-(--color-fg-muted)">
                 Professional E-Commerce Account Management Services.
               </p>
               <div className="mt-6 flex gap-3">
@@ -58,7 +58,7 @@ export function Footer() {
                   <a
                     key={i}
                     href={s.href}
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--color-border-strong)] text-[var(--color-fg-muted)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-primary)] hover:text-[var(--color-fg)] hover:shadow-[0_0_20px_-6px_var(--color-primary)]"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--color-border-strong)] text-(--color-fg-muted) transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-primary)] hover:text-(--color-fg) hover:shadow-[0_0_20px_-6px_var(--color-primary)]"
                   >
                     <s.icon className="h-4 w-4" />
                   </a>
@@ -68,13 +68,13 @@ export function Footer() {
 
             {columns.map((col) => (
               <div key={col.title}>
-                <h4 className="text-sm font-semibold text-[var(--color-fg)]">{col.title}</h4>
+                <h4 className="text-sm font-semibold text-(--color-fg)">{col.title}</h4>
                 <ul className="mt-4 space-y-3">
                   {col.links.map((link) => (
                     <li key={link.label}>
                       <Link
                         href={link.href}
-                        className="underline-anim text-sm text-[var(--color-fg-muted)] transition-colors hover:text-[var(--color-fg)]"
+                        className="underline-anim text-sm text-(--color-fg-muted) transition-colors hover:text-(--color-fg)"
                       >
                         {link.label}
                       </Link>
@@ -87,10 +87,10 @@ export function Footer() {
         </Reveal>
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-[var(--color-border)] pt-8 sm:flex-row">
-          <p className="text-xs text-[var(--color-fg-subtle)]">
+          <p className="text-xs text-(--color-fg-subtle)">
             © {new Date().getFullYear().toString()} {SITE.name}. All rights reserved.
           </p>
-          <p className="text-xs text-[var(--color-fg-subtle)]">Designed &amp; built with care.</p>
+          <p className="text-xs text-(--color-fg-subtle)">Designed &amp; built with care.</p>
         </div>
       </div>
     </footer>

@@ -21,10 +21,10 @@ export function ServicesWhyChoose() {
             <ul className="mt-10 space-y-5">
               {points.map((p) => (
                 <li key={p} className="flex items-start gap-3">
-                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-fg)] text-[var(--color-bg)]">
+                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-fg)] text-(--color-bg)">
                     <Check className="h-3 w-3" />
                   </span>
-                  <span className="text-[var(--color-fg-muted)]">{p}</span>
+                  <span className="text-(--color-fg-muted)">{p}</span>
                 </li>
               ))}
             </ul>

@@ -15,9 +15,9 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
     "text-white shadow-[var(--shadow-glow)] bg-[image:var(--gradient-brand)] bg-size-[200%_200%] hover:bg-[position:100%_50%]",
-  secondary: "bg-[var(--color-surface)] text-[var(--color-fg)] border border-[var(--color-border-strong)] hover:bg-[var(--color-surface-2)]",
-  outline: "bg-transparent border border-[var(--color-border-strong)] text-[var(--color-fg)] hover:bg-[var(--overlay-soft)]",
-  ghost: "bg-transparent text-[var(--color-fg-muted)] hover:text-[var(--color-fg)] hover:bg-[var(--overlay-soft)]",
+  secondary: "bg-[var(--color-surface)] text-(--color-fg) border border-[var(--color-border-strong)] hover:bg-[var(--color-surface-2)]",
+  outline: "bg-transparent border border-[var(--color-border-strong)] text-(--color-fg) hover:bg-[var(--overlay-soft)]",
+  ghost: "bg-transparent text-(--color-fg-muted) hover:text-(--color-fg) hover:bg-[var(--overlay-soft)]",
 };
 
 const sizeClasses: Record<ButtonSize, string> = {

@@ -21,7 +21,7 @@ export function WhyChooseUs() {
           <h2 className="mt-6 text-3xl font-semibold tracking-tight sm:text-5xl">
             Why Choose <span className="text-gradient">Clique eShop?</span>
           </h2>
-          <p className="mt-4 max-w-md text-lg text-[var(--color-fg-muted)]">
+          <p className="mt-4 max-w-md text-lg text-(--color-fg-muted)">
             We help e-commerce sellers grow faster with complete account solutions across every major marketplace.
           </p>
 
@@ -34,7 +34,7 @@ export function WhyChooseUs() {
             ].map((s) => (
               <div key={s.label} className="rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--overlay-subtle)] p-4">
                 <p className="text-2xl font-semibold text-gradient">{s.value}</p>
-                <p className="mt-1 text-xs text-[var(--color-fg-subtle)]">{s.label}</p>
+                <p className="mt-1 text-xs text-(--color-fg-subtle)">{s.label}</p>
               </div>
             ))}
           </div>
@@ -44,9 +44,9 @@ export function WhyChooseUs() {
           {points.map((p) => (
             <StaggerItem key={p.title} direction="right">
               <div className="gradient-border h-full rounded-[var(--radius-lg)] bg-[var(--color-surface)] p-6 transition-transform duration-500 hover:-translate-y-1">
-                <p.icon className="h-7 w-7 text-[var(--color-primary)]" />
+                <p.icon className="h-7 w-7 text-(--color-primary)" />
                 <h3 className="mt-4 font-semibold">{p.title}</h3>
-                <p className="mt-2 text-sm text-[var(--color-fg-muted)]">{p.desc}</p>
+                <p className="mt-2 text-sm text-(--color-fg-muted)">{p.desc}</p>
               </div>
             </StaggerItem>
           ))}

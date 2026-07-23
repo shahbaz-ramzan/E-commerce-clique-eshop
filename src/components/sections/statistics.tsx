@@ -25,7 +25,7 @@ export function Statistics() {
               <p className="text-4xl font-semibold text-gradient sm:text-5xl">
                 <AnimatedCounter value={s.value} suffix={s.suffix} prefix={s.prefix} />
               </p>
-              <p className="mt-2 text-sm text-[var(--color-fg-muted)]">{s.label}</p>
+              <p className="mt-2 text-sm text-(--color-fg-muted)">{s.label}</p>
             </StaggerItem>
           ))}
         </StaggerGroup>

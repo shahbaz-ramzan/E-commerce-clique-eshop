@@ -36,7 +36,7 @@ export function ProcessTimeline() {
                 {s.step}
               </motion.div>
               <h3 className="mt-6 text-lg font-semibold">{s.title}</h3>
-              <p className="mt-2 text-sm text-[var(--color-fg-muted)]">{s.desc}</p>
+              <p className="mt-2 text-sm text-(--color-fg-muted)">{s.desc}</p>
             </Reveal>
           ))}
         </div>

@@ -26,13 +26,13 @@ export function AboutMission() {
             <h2 className="mt-6 text-2xl font-semibold tracking-tight sm:text-4xl">
               Transparency <span className="text-gradient">You Can Trust</span>
             </h2>
-            <p className="mt-4 text-lg leading-relaxed text-[var(--color-fg-muted)]">
+            <p className="mt-4 text-lg leading-relaxed text-(--color-fg-muted)">
               Clique eShop was founded to give e-commerce sellers a partner they can rely on — one that treats
               every account like its own. We combine hands-on account management with authentic sourcing and
               data-driven strategy so sellers on Amazon, Walmart, TikTok Shop, and eBay can grow without the
               guesswork.
             </p>
-            <p className="mt-4 text-lg leading-relaxed text-[var(--color-fg-muted)]">
+            <p className="mt-4 text-lg leading-relaxed text-(--color-fg-muted)">
               Every client gets full visibility into the work being done on their account, with real-time access
               and honest reporting at every step.
             </p>

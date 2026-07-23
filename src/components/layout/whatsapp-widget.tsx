@@ -36,7 +36,7 @@ export function WhatsAppWidget({ message = DEFAULT_MESSAGE }: { message?: string
             </button>
           </div>
           <div className="flex flex-col gap-3 p-4">
-            <p className="text-sm text-[var(--color-fg-muted)]">
+            <p className="text-sm text-(--color-fg-muted)">
               Have a question? Message us on WhatsApp and we&apos;ll reply shortly.
             </p>
             <a

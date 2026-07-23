@@ -28,10 +28,10 @@ export function AboutDifferentiators() {
           {points.map((p) => (
             <StaggerItem key={p.title}>
               <div className="flex items-start gap-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--overlay-subtle)] p-5">
-                <p.icon className="mt-0.5 h-5 w-5 shrink-0 text-[var(--color-success)]" />
+                <p.icon className="mt-0.5 h-5 w-5 shrink-0 text-(--color-success)" />
                 <div>
                   <h3 className="font-semibold">{p.title}</h3>
-                  <p className="mt-1 text-sm text-[var(--color-fg-muted)]">{p.desc}</p>
+                  <p className="mt-1 text-sm text-(--color-fg-muted)">{p.desc}</p>
                 </div>
               </div>
             </StaggerItem>

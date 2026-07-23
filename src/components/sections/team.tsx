@@ -38,7 +38,7 @@ export function Team() {
                   </div>
                 </div>
                 <h3 className="mt-4 font-semibold">{member.name}</h3>
-                <p className="text-sm text-[var(--color-fg-muted)]">{member.role}</p>
+                <p className="text-sm text-(--color-fg-muted)">{member.role}</p>
               </motion.div>
             </StaggerItem>
           ))}

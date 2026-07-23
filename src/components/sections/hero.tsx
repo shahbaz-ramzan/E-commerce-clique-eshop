@@ -69,7 +69,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.6 }}
-            className="mt-6 max-w-md text-lg text-[var(--color-fg-muted)]"
+            className="mt-6 max-w-md text-lg text-(--color-fg-muted)"
           >
             We help e-commerce sellers grow faster with complete account solutions — from product sourcing and listing optimization to sales, order, and performance management.
           </motion.p>
@@ -92,7 +92,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 1 }}
-            className="mt-12 flex items-center gap-4 text-xs text-[var(--color-fg-subtle)]"
+            className="mt-12 flex items-center gap-4 text-xs text-(--color-fg-subtle)"
           >
             <div className="flex -space-x-3">
               {AVATARS.map((src, i) => (
@@ -125,8 +125,8 @@ export function Hero() {
             <div className="mt-6 space-y-5">
               <div className="rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--overlay-subtle)] p-4">
                 <div className="flex items-center justify-between">
-                  <p className="text-xs text-[var(--color-fg-subtle)]">Revenue this month</p>
-                  <span className="flex items-center gap-1 rounded-full bg-[var(--color-success)]/15 px-2 py-0.5 text-[10px] font-semibold text-[var(--color-success)]">
+                  <p className="text-xs text-(--color-fg-subtle)">Revenue this month</p>
+                  <span className="flex items-center gap-1 rounded-full bg-[var(--color-success)]/15 px-2 py-0.5 text-[10px] font-semibold text-(--color-success)">
                     <TrendingUp className="h-3 w-3" /> +18%
                   </span>
                 </div>
@@ -163,14 +163,14 @@ export function Hero() {
               <div className="grid grid-cols-2 gap-3">
                 {["Clients", "Revenue Driven", "Years", "Marketplaces"].map((label, i) => (
                   <div key={label} className="rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--overlay-subtle)] p-3">
-                    <p className="text-[10px] text-[var(--color-fg-subtle)]">{label}</p>
+                    <p className="text-[10px] text-(--color-fg-subtle)">{label}</p>
                     <p className="mt-1 text-lg font-semibold">{["100+", "$1M", "3+", "4"][i]}</p>
                   </div>
                 ))}
               </div>
 
               <div>
-                <p className="text-[10px] text-[var(--color-fg-subtle)]">Weekly order volume</p>
+                <p className="text-[10px] text-(--color-fg-subtle)">Weekly order volume</p>
                 <div className="mt-2 flex h-16 items-end gap-1.5">
                   {[40, 65, 45, 80, 60, 95, 70, 50, 85, 100, 75, 90].map((h, i) => (
                     <motion.span
@@ -191,8 +191,8 @@ export function Hero() {
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             className="glass absolute -top-8 -left-10 z-20 rounded-[var(--radius-md)] px-4 py-3 shadow-[var(--shadow-md)]"
           >
-            <p className="text-[10px] text-[var(--color-fg-subtle)]">New order</p>
-            <p className="text-sm font-semibold text-[var(--color-success)]">Amazon +$1,204.00</p>
+            <p className="text-[10px] text-(--color-fg-subtle)">New order</p>
+            <p className="text-sm font-semibold text-(--color-success)">Amazon +$1,204.00</p>
           </motion.div>
 
           <motion.div
@@ -200,7 +200,7 @@ export function Hero() {
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
             className="glass absolute -right-8 -bottom-8 z-20 rounded-[var(--radius-md)] px-4 py-3 shadow-[var(--shadow-md)]"
           >
-            <p className="text-[10px] text-[var(--color-fg-subtle)]">Account Health</p>
+            <p className="text-[10px] text-(--color-fg-subtle)">Account Health</p>
             <p className="text-sm font-semibold">Excellent</p>
           </motion.div>
         </motion.div>
@@ -213,7 +213,7 @@ export function Hero() {
         className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2"
       >
         <motion.div animate={{ y: [0, 8, 0] }} transition={{ duration: 1.8, repeat: Infinity }}>
-          <ChevronDown className="h-5 w-5 text-[var(--color-fg-subtle)]" />
+          <ChevronDown className="h-5 w-5 text-(--color-fg-subtle)" />
         </motion.div>
       </motion.div>
     </section>

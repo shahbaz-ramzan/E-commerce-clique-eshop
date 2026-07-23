@@ -53,7 +53,7 @@ export function FAQ() {
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                       >
-                        <p className="px-6 pb-5 text-sm leading-relaxed text-[var(--color-fg-muted)]">{faq.a}</p>
+                        <p className="px-6 pb-5 text-sm leading-relaxed text-(--color-fg-muted)">{faq.a}</p>
                       </motion.div>
                     )}
                   </AnimatePresence>

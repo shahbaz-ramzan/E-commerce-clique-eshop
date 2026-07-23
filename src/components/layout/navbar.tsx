@@ -77,8 +77,8 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "relative rounded-full px-4 py-2 text-sm font-medium text-[var(--color-fg-muted)] transition-colors hover:text-[var(--color-fg)]",
-                    isActive && "text-[var(--color-fg)]"
+                    "relative rounded-full px-4 py-2 text-sm font-medium text-(--color-fg-muted) transition-colors hover:text-(--color-fg)",
+                    isActive && "text-(--color-fg)"
                   )}
                 >
                   {link.label}
@@ -103,7 +103,7 @@ export function Navbar() {
           <button
             aria-label="Toggle menu"
             onClick={() => setOpen((o) => !o)}
-            className="relative z-10 flex h-9 w-9 items-center justify-center rounded-full text-[var(--color-fg)] md:hidden"
+            className="relative z-10 flex h-9 w-9 items-center justify-center rounded-full text-(--color-fg) md:hidden"
           >
             <AnimatePresence mode="wait" initial={false}>
               {open ? (
@@ -140,7 +140,7 @@ export function Navbar() {
                   <Link
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="block rounded-xl px-4 py-3 text-sm font-medium text-[var(--color-fg-muted)] hover:bg-[var(--overlay-soft)] hover:text-[var(--color-fg)]"
+                    className="block rounded-xl px-4 py-3 text-sm font-medium text-(--color-fg-muted) hover:bg-[var(--overlay-soft)] hover:text-(--color-fg)"
                   >
                     {link.label}
                   </Link>

@@ -14,7 +14,7 @@ export function AboutScaling() {
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <Reveal direction="left">
             <h2 className="text-3xl font-semibold tracking-tight sm:text-5xl">Start Scaling Today</h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-[var(--color-fg-muted)]">
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-(--color-fg-muted)">
               Whether you&apos;re launching your first store or managing a multi-platform brand, Clique eShop
               provides the expertise, tools, distributor connections, and strategies you need to scale with
               confidence. Experience transparency, professionalism, and measurable success — all under one roof.

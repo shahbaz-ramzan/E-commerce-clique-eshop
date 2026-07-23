@@ -41,7 +41,7 @@ export function Features() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold">Account Health Score</p>
-                  <p className="mt-1 text-sm text-[var(--color-fg-muted)]">Excellent — fully compliant across all marketplaces.</p>
+                  <p className="mt-1 text-sm text-(--color-fg-muted)">Excellent — fully compliant across all marketplaces.</p>
                 </div>
               </div>
 
@@ -56,10 +56,10 @@ export function Features() {
                     className="flex items-center justify-between rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--overlay-subtle)] px-4 py-3"
                   >
                     <span className="flex items-center gap-2 text-sm">
-                      <CheckCircle2 className="h-4 w-4 text-[var(--color-success)]" />
+                      <CheckCircle2 className="h-4 w-4 text-(--color-success)" />
                       {item.label}
                     </span>
-                    <span className="text-sm font-semibold text-[var(--color-fg-muted)]">{item.value}</span>
+                    <span className="text-sm font-semibold text-(--color-fg-muted)">{item.value}</span>
                   </motion.div>
                 ))}
               </div>
@@ -79,11 +79,11 @@ export function Features() {
                 <StaggerItem key={f.title} direction="left">
                   <div className="flex gap-4 rounded-[var(--radius-md)] p-2 transition-colors hover:bg-[var(--overlay-subtle)]">
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-[var(--overlay-soft)]">
-                      <f.icon className="h-5 w-5 text-[var(--color-primary)]" />
+                      <f.icon className="h-5 w-5 text-(--color-primary)" />
                     </div>
                     <div>
                       <h3 className="font-semibold">{f.title}</h3>
-                      <p className="mt-1 text-sm text-[var(--color-fg-muted)]">{f.desc}</p>
+                      <p className="mt-1 text-sm text-(--color-fg-muted)">{f.desc}</p>
                     </div>
                   </div>
                 </StaggerItem>

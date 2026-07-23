@@ -7,7 +7,7 @@ export function TrustedBy() {
     <section className="relative border-y border-[var(--color-border)] bg-[var(--color-bg-elevated)] py-14">
       <div className="mx-auto max-w-[var(--container-max)] px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <p className="text-center text-xs font-medium uppercase tracking-widest text-[var(--color-fg-subtle)]">
+          <p className="text-center text-xs font-medium uppercase tracking-widest text-(--color-fg-subtle)">
             Managing seller accounts on
           </p>
         </Reveal>
@@ -18,7 +18,7 @@ export function TrustedBy() {
           {[...logos, ...logos].map((logo, i) => (
             <span
               key={i}
-              className="flex items-center text-2xl font-semibold tracking-tight text-[var(--color-fg-subtle)] opacity-60 transition-opacity hover:opacity-100"
+              className="flex items-center text-2xl font-semibold tracking-tight text-(--color-fg-subtle) opacity-60 transition-opacity hover:opacity-100"
             >
               {logo}
             </span>

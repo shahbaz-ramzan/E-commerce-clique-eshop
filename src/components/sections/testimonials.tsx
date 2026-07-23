@@ -50,7 +50,7 @@ export function Testimonials() {
         </Reveal>
 
         <div className="animated-border glass-strong relative mt-16 overflow-hidden rounded-[var(--radius-xl)] p-8 sm:p-12">
-          <Quote className="h-10 w-10 text-[var(--color-primary)] opacity-40" />
+          <Quote className="h-10 w-10 text-(--color-primary) opacity-40" />
 
           <AnimatePresence mode="wait">
             <motion.div
@@ -63,7 +63,7 @@ export function Testimonials() {
             >
               <div className="flex gap-1">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-[var(--color-warning)] text-[var(--color-warning)]" />
+                  <Star key={i} className="h-4 w-4 fill-[var(--color-warning)] text-(--color-warning)" />
                 ))}
               </div>
               <p className="mt-4 text-xl leading-relaxed sm:text-2xl">&ldquo;{active.quote}&rdquo;</p>
@@ -73,7 +73,7 @@ export function Testimonials() {
                 </span>
                 <div>
                   <p className="font-semibold">{active.name}</p>
-                  <p className="text-sm text-[var(--color-fg-muted)]">{active.role}</p>
+                  <p className="text-sm text-(--color-fg-muted)">{active.role}</p>
                 </div>
               </div>
             </motion.div>
