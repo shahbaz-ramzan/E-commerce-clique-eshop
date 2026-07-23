@@ -61,7 +61,7 @@ export function Navbar() {
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className={cn(
             "mt-4 flex h-16 items-center justify-between rounded-full px-4 sm:px-6 transition-all duration-500 ease-[var(--ease-soft)]",
-            scrolled ? "glass-strong shadow-[var(--shadow-md)]" : "bg-transparent border border-transparent"
+            scrolled ? "glass-strong shadow-[var(--shadow-md)]" : "glass"
           )}
         >
           <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">

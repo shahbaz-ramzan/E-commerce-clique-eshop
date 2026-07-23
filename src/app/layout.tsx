@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/smooth-scroll-provider";
+import { WhatsAppWidget } from "@/components/layout/whatsapp-widget";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -58,16 +59,15 @@ const organizationSchema = {
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   image: `${siteUrl}/logo.png`,
-  telephone: "+1-555-010-0100",
-  email: "hello@cliqueeshop.com",
+  telephone: "+92-322-8406154",
+  email: "majid@cliqueeshop.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "123 Commerce Ave",
-    addressLocality: "San Francisco",
-    addressRegion: "CA",
-    addressCountry: "US",
+    streetAddress: "220 Ferozpur Road, Muslim Town",
+    addressLocality: "Lahore",
+    addressCountry: "PK",
   },
-  areaServed: "US",
+  areaServed: "PK",
   priceRange: "$$",
 };
 
@@ -87,6 +87,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
         <SmoothScrollProvider>{children}</SmoothScrollProvider>
+        <WhatsAppWidget />
       </body>
     </html>
   );

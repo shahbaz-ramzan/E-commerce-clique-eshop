@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useForm, ValidationError } from "@formspree/react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Mail, Phone, MapPin, CheckCircle2 } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
@@ -9,18 +9,13 @@ import { Button } from "@/components/ui/button";
 import { TextField, TextAreaField } from "@/components/ui/input";
 
 const info = [
-  { icon: Mail, label: "Email", value: "hello@cliqueeshop.com" },
-  { icon: Phone, label: "Phone", value: "+1 (555) 010-0100" },
-  { icon: MapPin, label: "Office", value: "123 Commerce Ave, San Francisco, CA" },
+  { icon: Mail, label: "Email", value: "majid@cliqueeshop.com" },
+  { icon: Phone, label: "Phone", value: "+92 322 8406154" },
+  { icon: MapPin, label: "Office", value: "220 Ferozpur Road, Ichra, Lahore" },
 ];
 
 export function Contact() {
-  const [submitted, setSubmitted] = useState(false);
-
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    setSubmitted(true);
-  }
+  const [state, handleSubmit] = useForm("maqrpqrv");
 
   return (
     <section id="contact" className="relative py-28 sm:py-36">
@@ -29,10 +24,12 @@ export function Contact() {
           <Reveal direction="left">
             <Badge>Contact</Badge>
             <h2 className="mt-6 text-3xl font-semibold tracking-tight sm:text-5xl">
-              Would you like to <span className="text-gradient">start a project with us?</span>
+              Would you like to{" "}
+              <span className="text-gradient">start a project with us?</span>
             </h2>
             <p className="mt-4 max-w-md text-lg text-[var(--color-fg-muted)]">
-              Tell us about your store and marketplace goals — we&apos;ll get back to you shortly.
+              Tell us about your store and marketplace goals — we&apos;ll get
+              back to you shortly.
             </p>
 
             <div className="mt-10 space-y-5">
@@ -42,7 +39,9 @@ export function Contact() {
                     <item.icon className="h-5 w-5 text-[var(--color-primary)]" />
                   </div>
                   <div>
-                    <p className="text-xs text-[var(--color-fg-subtle)]">{item.label}</p>
+                    <p className="text-xs text-[var(--color-fg-subtle)]">
+                      {item.label}
+                    </p>
                     <p className="text-sm font-medium">{item.value}</p>
                   </div>
                 </div>
@@ -53,7 +52,7 @@ export function Contact() {
           <Reveal direction="right">
             <div className="animated-border glass-strong relative overflow-hidden rounded-[var(--radius-xl)] p-8">
               <AnimatePresence mode="wait">
-                {submitted ? (
+                {state.succeeded ? (
                   <motion.div
                     key="success"
                     initial={{ opacity: 0, scale: 0.9 }}
@@ -63,7 +62,11 @@ export function Contact() {
                     <motion.div
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
-                      transition={{ type: "spring", stiffness: 260, damping: 18 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 260,
+                        damping: 18,
+                      }}
                     >
                       <CheckCircle2 className="h-16 w-16 text-[var(--color-success)]" />
                     </motion.div>
@@ -85,11 +88,22 @@ export function Contact() {
                       <TextField label="First name" name="firstName" required />
                       <TextField label="Last name" name="lastName" required />
                     </div>
-                    <TextField label="Email address" type="email" name="email" required />
+                    <TextField
+                      label="Email address"
+                      type="email"
+                      name="email"
+                      required
+                    />
+                    <ValidationError prefix="Email" field="email" errors={state.errors} />
                     <TextField label="Company" name="company" />
-                    <TextAreaField label="Tell us about your project" name="message" required />
-                    <Button type="submit" size="lg" className="w-full">
-                      Send message
+                    <TextAreaField
+                      label="Tell us about your project"
+                      name="message"
+                      required
+                    />
+                    <ValidationError prefix="Message" field="message" errors={state.errors} />
+                    <Button type="submit" size="lg" className="w-full" disabled={state.submitting}>
+                      {state.submitting ? "Sending..." : "Send message"}
                     </Button>
                   </motion.form>
                 )}
