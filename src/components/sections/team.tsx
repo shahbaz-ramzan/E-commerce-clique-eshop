@@ -37,10 +37,18 @@ export function Team() {
                     className="object-cover"
                   />
                   <div className="absolute inset-0 flex items-center justify-center gap-3 bg-black/40 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                    <a href="#" className="flex h-8 w-8 items-center justify-center rounded-full bg-white/20 backdrop-blur">
+                    <a
+                      href="/contact-us"
+                      aria-label={`Message ${member.name}`}
+                      className="flex h-8 w-8 items-center justify-center rounded-full bg-white/20 backdrop-blur"
+                    >
                       <MessageCircle className="h-4 w-4 text-white" />
                     </a>
-                    <a href="#" className="flex h-8 w-8 items-center justify-center rounded-full bg-white/20 backdrop-blur">
+                    <a
+                      href="/services"
+                      aria-label={`View ${member.name}'s work`}
+                      className="flex h-8 w-8 items-center justify-center rounded-full bg-white/20 backdrop-blur"
+                    >
                       <Briefcase className="h-4 w-4 text-white" />
                     </a>
                   </div>

@@ -12,19 +12,19 @@ const testimonials = [
     quote: "Clique eShop took over our Amazon account and turned it around within weeks — sales and account health both improved fast.",
     name: "Jordan Avery",
     role: "Amazon Seller",
-    avatar: "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=100&h=100&fit=crop&q=80",
+    avatar: "/images/avatars/testimonial-1.jpg",
   },
   {
     quote: "Their team handles our Walmart listings and orders end-to-end. Transparent, reliable, and easy to work with.",
     name: "Sam Rivera",
     role: "Walmart Seller",
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&q=80",
+    avatar: "/images/avatars/testimonial-2.jpg",
   },
   {
     quote: "From product sourcing to TikTok Shop management, Clique eShop has been a true growth partner for our store.",
     name: "Casey Morgan",
     role: "eBay & TikTok Shop Seller",
-    avatar: "https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=100&h=100&fit=crop&q=80",
+    avatar: "/images/avatars/testimonial-3.jpg",
   },
 ];
 

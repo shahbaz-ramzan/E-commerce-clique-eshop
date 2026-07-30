@@ -2,29 +2,22 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useRouter, usePathname } from "next/navigation";
+import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { NAV_LINKS, SITE } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
 import { LogoMark } from "@/components/layout/logo";
-import { useSmoothScroll } from "@/components/providers/smooth-scroll-provider";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string>("");
   const router = useRouter();
-  const pathname = usePathname();
-  const { scrollTo } = useSmoothScroll();
 
   function goToContact() {
-    if (pathname === "/") {
-      scrollTo("#contact");
-    } else {
-      router.push("/#contact");
-    }
+    router.push("/contact-us");
   }
 
   useEffect(() => {
@@ -60,8 +53,8 @@ export function Navbar() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className={cn(
-            "mt-4 flex h-16 items-center justify-between rounded-full px-4 sm:px-6 transition-all duration-500 ease-[var(--ease-soft)]",
-            scrolled ? "glass-strong shadow-[var(--shadow-md)]" : "glass"
+            "mt-4 flex h-16 items-center justify-between rounded-full px-4 sm:px-6 transition-all duration-500 ease-[var(--ease-soft)] glass-strong",
+            scrolled && "shadow-(--shadow-md)"
           )}
         >
           <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
@@ -78,6 +71,7 @@ export function Navbar() {
                   href={link.href}
                   className={cn(
                     "relative rounded-full px-4 py-2 text-sm font-medium text-(--color-fg-muted) transition-colors hover:text-(--color-fg)",
+                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary)",
                     isActive && "text-(--color-fg)"
                   )}
                 >
@@ -102,8 +96,10 @@ export function Navbar() {
 
           <button
             aria-label="Toggle menu"
+            aria-expanded={open}
+            aria-controls="mobile-nav-menu"
             onClick={() => setOpen((o) => !o)}
-            className="relative z-10 flex h-9 w-9 items-center justify-center rounded-full text-(--color-fg) md:hidden"
+            className="relative z-10 flex h-9 w-9 items-center justify-center rounded-full text-(--color-fg) focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary) md:hidden"
           >
             <AnimatePresence mode="wait" initial={false}>
               {open ? (
@@ -123,6 +119,7 @@ export function Navbar() {
       <AnimatePresence>
         {open && (
           <motion.div
+            id="mobile-nav-menu"
             initial={{ opacity: 0, y: -12, height: 0 }}
             animate={{ opacity: 1, y: 0, height: "auto" }}
             exit={{ opacity: 0, y: -12, height: 0 }}

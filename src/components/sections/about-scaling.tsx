@@ -19,14 +19,14 @@ export function AboutScaling() {
               provides the expertise, tools, distributor connections, and strategies you need to scale with
               confidence. Experience transparency, professionalism, and measurable success — all under one roof.
             </p>
-            <Button size="lg" className="mt-10" onClick={() => router.push("/#contact")}>
+            <Button size="lg" className="mt-10" onClick={() => router.push("/contact-us")}>
               Book a Meeting
             </Button>
           </Reveal>
 
           <Reveal direction="right" className="relative aspect-square overflow-hidden rounded-[var(--radius-xl)]">
             <Image
-              src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1000&q=80"
+              src="/images/about-scaling.jpg"
               alt="Seller dashboard workspace"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"

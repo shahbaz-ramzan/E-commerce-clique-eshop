@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { ShoppingCart, HeadsetIcon, Music2, Briefcase } from "lucide-react";
-import { Reveal, StaggerGroup, StaggerItem } from "@/components/motion/reveal";
+import { StaggerGroup, StaggerItem } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 
 const services = [
@@ -73,7 +73,7 @@ export function ServicesDetail() {
               <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-(--color-fg-muted)">
                 {s.points.join(" ")}
               </p>
-              <Button variant="outline" className="mt-6" onClick={() => router.push("/#contact")}>
+              <Button variant="outline" className="mt-6" onClick={() => router.push("/contact-us")}>
                 Explore More
               </Button>
             </StaggerItem>

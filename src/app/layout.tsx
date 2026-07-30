@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { MotionConfig } from "framer-motion";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/smooth-scroll-provider";
 import { WhatsAppWidget } from "@/components/layout/whatsapp-widget";
@@ -86,8 +87,10 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
-        <SmoothScrollProvider>{children}</SmoothScrollProvider>
-        <WhatsAppWidget />
+        <MotionConfig reducedMotion="user">
+          <SmoothScrollProvider>{children}</SmoothScrollProvider>
+          <WhatsAppWidget />
+        </MotionConfig>
       </body>
     </html>
   );

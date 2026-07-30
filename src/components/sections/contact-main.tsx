@@ -54,6 +54,11 @@ export function ContactMain() {
                     className="space-y-5"
                   >
                     <TextField label="Your Name" name="name" required />
+                    <ValidationError
+                      prefix="Name"
+                      field="name"
+                      errors={state.errors}
+                    />
                     <TextField
                       label="Your Email"
                       type="email"

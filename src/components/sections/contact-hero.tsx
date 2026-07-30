@@ -10,8 +10,8 @@ export function ContactHero() {
   return (
     <section className="relative flex min-h-[60vh] items-center overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1800&q=80"
-        alt="E-commerce analytics dashboard"
+        src="/images/contact-hero.jpg"
+        alt="Office desk with phone, ready to take a call"
         fill
         priority
         sizes="100vw"

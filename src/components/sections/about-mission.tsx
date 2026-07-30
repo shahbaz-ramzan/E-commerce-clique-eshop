@@ -13,7 +13,7 @@ export function AboutMission() {
         <div className="mt-16 grid gap-12 lg:grid-cols-2 lg:items-center">
           <Reveal direction="right" className="relative aspect-4/3 overflow-hidden rounded-[var(--radius-xl)]">
             <Image
-              src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=1200&q=80"
+              src="/images/about-mission.jpg"
               alt="Clique eShop team at work"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"

@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowRight, PlayCircle, ChevronDown, TrendingUp } from "lucide-react";
@@ -9,13 +10,14 @@ import { Badge } from "@/components/ui/badge";
 import { AuroraBackground, GridOverlay } from "@/components/motion/background-fx";
 
 const AVATARS = [
-  "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=100&h=100&fit=crop&q=80",
-  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&q=80",
-  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&q=80",
-  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&q=80",
+  "/images/avatars/hero-1.jpg",
+  "/images/avatars/hero-2.jpg",
+  "/images/avatars/hero-3.jpg",
+  "/images/avatars/hero-4.jpg",
 ];
 
 export function Hero() {
+  const router = useRouter();
   const ref = useRef<HTMLDivElement>(null);
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
@@ -80,11 +82,11 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.75 }}
             className="mt-10 flex flex-wrap items-center gap-4"
           >
-            <Button size="lg">
-              About Us <ArrowRight className="h-4 w-4" />
+            <Button size="lg" onClick={() => router.push("/contact-us")}>
+              Get a Quote <ArrowRight className="h-4 w-4" />
             </Button>
-            <Button size="lg" variant="outline">
-              <PlayCircle className="h-4 w-4" /> Get a Quote
+            <Button size="lg" variant="outline" onClick={() => router.push("/about-us")}>
+              <PlayCircle className="h-4 w-4" /> About Us
             </Button>
           </motion.div>
 
@@ -95,7 +97,7 @@ export function Hero() {
             className="mt-12 flex items-center gap-4 text-xs text-(--color-fg-subtle)"
           >
             <div className="flex -space-x-3">
-              {AVATARS.map((src, i) => (
+              {AVATARS.map((src) => (
                 <span key={src} className="relative h-8 w-8 overflow-hidden rounded-full border-2 border-[var(--color-bg)]">
                   <Image src={src} alt="" fill sizes="32px" className="object-cover" />
                 </span>

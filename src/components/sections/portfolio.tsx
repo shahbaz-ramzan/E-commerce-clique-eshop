@@ -12,25 +12,25 @@ const projects = [
     title: "Amazon Store Turnaround",
     category: "Amazon",
     icon: ShoppingCart,
-    image: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&q=80",
+    image: "/images/portfolio/portfolio-1.jpg",
   },
   {
     title: "Walmart Seller Growth",
     category: "Walmart",
     icon: Store,
-    image: "https://images.unsplash.com/photo-1601598851547-4302969d0614?w=1200&q=80",
+    image: "/images/portfolio/portfolio-2.jpg",
   },
   {
     title: "TikTok Shop Launch",
     category: "TikTok Shop",
     icon: Music2,
-    image: "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=1200&q=80",
+    image: "/images/portfolio/portfolio-3.jpg",
   },
   {
     title: "eBay Account Optimization",
     category: "eBay",
     icon: Briefcase,
-    image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1200&q=80",
+    image: "/images/portfolio/portfolio-4.jpg",
   },
 ];
 

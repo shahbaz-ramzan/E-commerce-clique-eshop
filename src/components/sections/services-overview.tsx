@@ -62,7 +62,7 @@ export function ServicesOverview() {
                 <h3 className="mt-6 text-lg font-semibold">{service.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-(--color-fg-muted)">{service.desc}</p>
                 <a
-                  href="#contact"
+                  href="/contact-us"
                   className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-(--color-primary) transition-transform group-hover:translate-x-1"
                 >
                   Learn more <ArrowUpRight className="h-4 w-4" />

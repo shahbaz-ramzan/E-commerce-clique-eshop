@@ -12,8 +12,8 @@ export function ServicesHero() {
   return (
     <section className="relative flex min-h-[70vh] items-center overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1800&q=80"
-        alt="E-commerce analytics dashboard"
+        src="/images/services-hero.jpg"
+        alt="Dark analytics dashboard on laptop screen"
         fill
         priority
         sizes="100vw"
@@ -27,7 +27,7 @@ export function ServicesHero() {
           <p className="mx-auto mt-6 max-w-xl text-lg text-white/80">
             Contact us today to grow your online business with professional e-commerce account management.
           </p>
-          <Button size="lg" className="mt-10" onClick={() => router.push("/#contact")}>
+          <Button size="lg" className="mt-10" onClick={() => router.push("/contact-us")}>
             Get a Free Consultation <ArrowRight className="h-4 w-4" />
           </Button>
         </Reveal>

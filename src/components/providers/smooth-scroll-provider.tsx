@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useEffect, useRef, useState } from "react";
+import { createContext, useContext, useEffect, useRef } from "react";
 import Lenis from "lenis";
 
 const NAV_OFFSET = 96;
@@ -22,15 +22,28 @@ export function useSmoothScroll() {
   return useContext(SmoothScrollContext);
 }
 
+function prefersReducedMotion() {
+  return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function resolveHash(lenis: Lenis | null) {
+  if (!window.location.hash) return;
+  const target = document.querySelector(window.location.hash);
+  if (!target) return;
+  if (lenis) {
+    lenis.scrollTo(target as HTMLElement, { offset: -NAV_OFFSET });
+  } else {
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
 export function SmoothScrollProvider({ children }: { children: React.ReactNode }) {
   const lenisRef = useRef<Lenis | null>(null);
-  const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion) {
-      setReady(true);
-      return;
+    if (prefersReducedMotion()) {
+      const id = requestAnimationFrame(() => resolveHash(null));
+      return () => cancelAnimationFrame(id);
     }
 
     const lenis = new Lenis({
@@ -46,36 +59,23 @@ export function SmoothScrollProvider({ children }: { children: React.ReactNode }
       frameId = requestAnimationFrame(raf);
     }
     frameId = requestAnimationFrame(raf);
-    setReady(true);
+
+    // Smoothly resolve any #hash in the URL once Lenis is ready — handles both
+    // a hard navigation with a hash and a same-page hash Link click.
+    const hashId = requestAnimationFrame(() => resolveHash(lenis));
 
     return () => {
       cancelAnimationFrame(frameId);
+      cancelAnimationFrame(hashId);
       lenis.destroy();
       lenisRef.current = null;
     };
   }, []);
 
-  // Smoothly resolve any #hash in the URL once the page (and Lenis) is ready —
-  // handles both a hard navigation with a hash and a same-page hash Link click.
-  useEffect(() => {
-    if (!ready) return;
-    if (!window.location.hash) return;
-    const id = requestAnimationFrame(() => {
-      const target = document.querySelector(window.location.hash);
-      if (!target) return;
-      if (lenisRef.current) {
-        lenisRef.current.scrollTo(target as HTMLElement, { offset: -NAV_OFFSET });
-      } else {
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    });
-    return () => cancelAnimationFrame(id);
-  }, [ready]);
-
   function scrollTo(target: ScrollToTarget, options?: { offset?: number }) {
     const offset = options?.offset ?? -NAV_OFFSET;
     if (lenisRef.current) {
-      lenisRef.current.scrollTo(target as any, { offset });
+      lenisRef.current.scrollTo(target as string | HTMLElement, { offset });
       return;
     }
     const el = typeof target === "string" ? document.querySelector(target) : target;

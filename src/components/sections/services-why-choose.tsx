@@ -32,7 +32,7 @@ export function ServicesWhyChoose() {
 
           <Reveal direction="right" className="relative aspect-4/3 overflow-hidden rounded-[var(--radius-xl)]">
             <Image
-              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80"
+              src="/images/services-why-choose.jpg"
               alt="Marketing and advertising dashboard"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"

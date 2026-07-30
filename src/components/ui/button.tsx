@@ -63,6 +63,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
           sizeClasses[size],
           className
         )}
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any -- framer-motion's HTMLMotionProps conflicts with native button event types (e.g. onDrag)
         {...(props as any)}
       >
         <span ref={rippleHost} className="absolute inset-0 overflow-hidden rounded-full" />
